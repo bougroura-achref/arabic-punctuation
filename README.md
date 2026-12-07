@@ -2,7 +2,8 @@
 
 Our solution to the **ETC EXAI 2026 Arabic Punctuation Restoration** challenge (ENSIA Tech Community, hosted on Kaggle).
 
-> لا تنتظر. لا، انتظر. — same words, one comma, opposite meaning.
+<p dir="rtl" align="center"><b>لا تنتظر. لا، انتظر.</b></p>
+<p align="center"><i>Same words, one comma, opposite meaning.</i></p>
 
 Given an Arabic passage with all punctuation removed, predict for **every gap between two words** whether it takes a
 **period `.`**, a **comma `،`**, a **question mark `؟`**, a **colon `:`**, or **nothing**.
