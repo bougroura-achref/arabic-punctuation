@@ -1,0 +1,10 @@
+# training outputs / checkpoints / submissions
+exai_output/
+*.pt
+*.npy
+*.log
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
