@@ -77,8 +77,7 @@ Common settings: batch 32, max 512 tokens, AdamW (β = 0.9/0.98), layer-wise LR 
 src/train_kfold.py     trains one backbone: 5-fold OOF probs + full-data model + test probs + meta.json
 src/blend_submit.py    searches all ≤600M combinations, tunes weights + class biases, writes the submission
 src/run_queue.sh       trains several backbones in sequence on one GPU
-docs/v10_experimental_report.md   full report of the first approach (runs 1–14)
-figures/               plots used in the v10 report
+figures/               plots from the v10 experiments
 data/                  train.csv (20,346 labelled passages), test.csv (83,466), sample_submission.csv
 ```
 
@@ -119,6 +118,6 @@ Rough timing on one A100: 30–40 min for a base model, 1.5–2 h for a large on
 4. **Equal-weight ensembles can hurt.** A 50/50 average of a strong and a weak model scored below the strong model alone. Weights must be tuned.
 5. **What did not work:** a CRF decoder (collapsed to 97.5 % `N`, LB 0.336), 35 hand-crafted features on a randomly initialised layer, and averaging the weights of seeds that converged to very different scores.
 
-## License
+## Data
 
-Code released under the MIT License. The data in `data/` was provided by the ETC EXAI 2026 organisers and remains theirs.
+The data in `data/` was provided by the ETC EXAI 2026 organisers and remains theirs.
